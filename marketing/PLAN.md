@@ -94,3 +94,12 @@ Headroom (reclaimdiskspace.com/headroom/) is a Mac app that shows which apps use
 - Search Console set up for reclaimdiskspace.com?
 - Keep GoatCounter once the hub's counts are trusted?
 - Is there a release cadence worth announcing (version history on the site)?
+
+## Airwave (third product, same site)
+
+Airwave (reclaimdiskspace.com/airwave/) is a Mac app that analyzes home Wi-Fi: signal and noise, the clearest router channel, weak rooms (room survey), router vs. internet latency, bufferbloat, DNS speed, and setup problems like weak security or a Mac stuck on 2.4 GHz. Same price (pay what you want from $5, one-time), same Stripe account, same hub project. Told apart by page path (`/airwave/…`) and `product: airwave` on the `purchase` event (since Nov 28, 2026).
+
+- **Audience:** people with slow or patchy home Wi-Fi, dead zones, or video calls that stutter; people deciding whether they need a mesh system. They search "best wifi channel", "wifi analyzer mac", "why is my wifi slow", "wifi dead zones", "bufferbloat test".
+- **Goal:** organic search sales. Judge it on `purchase` events with `product: airwave`.
+- **Rules:** the accuracy and honest-claims rules above apply. Never promise faster internet; Airwave measures Wi-Fi and explains what to change. It cannot change router settings, only this Mac's DNS and Wi-Fi connection.
+- **Not yet:** Airwave's code lives in the MacUtilities folder, which has no GitHub repo, so the hub can't read its commits.

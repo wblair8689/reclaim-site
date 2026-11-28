@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airwave — fix your home Wi-Fi from your Mac</title>
+<meta name="description" content="Airwave checks your Mac's Wi-Fi, finds what's slowing it down, and tells you exactly what to change: the best router channel, weak rooms, slow DNS and more. One-time purchase from $5.">
+<link rel="canonical" href="https://reclaimdiskspace.com/airwave/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Airwave">
+<meta property="og:title" content="Airwave — fix your home Wi-Fi from your Mac">
+<meta property="og:description" content="Find out why your Wi-Fi is slow and exactly what to change: router channel, weak rooms, slow DNS and more.">
+<meta property="og:url" content="https://reclaimdiskspace.com/airwave/">
+<meta property="og:image" content="https://reclaimdiskspace.com/airwave/screenshots/channels.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Airwave", "description": "Airwave checks your Mac's Wi-Fi, finds what's slowing it down, and tells you exactly what to change: the best router channel, weak rooms, slow DNS and more. One-time purchase from $5.", "url": "https://reclaimdiskspace.com/airwave/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 15 or later", "softwareVersion": "1.0", "offers": {"@type": "Offer", "price": "5.00", "priceCurrency": "USD", "url": "https://reclaimdiskspace.com/airwave/", "availability": "https://schema.org/InStock"}}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--bg:#fff;--surface:#f5f6f8;--text:#1d1f23;--muted:#5c6370;--border:#e3e5e9;--accent:#2f6fde;--accent2:#14b8a6;--accent-text:#fff;--glow:rgba(47,111,222,.14);--bar:rgba(255,255,255,.8)}
+  @media (prefers-color-scheme:dark){:root{--bg:#101114;--surface:#1b1d22;--text:#eceef1;--muted:#a2a8b3;--border:#2c2f36;--accent:#5b92f0;--accent2:#2dd4bf;--accent-text:#0d1220;--glow:rgba(91,146,240,.18);--bar:rgba(16,17,20,.8)}}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px}
+  .topbar{position:sticky;top:0;z-index:10;background:var(--bar);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--text);text-decoration:none}
+  .brand img{width:28px;height:28px}
+  .topbar nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:20px}
+  .topbar nav a:hover{color:var(--text)}
+  .topbar nav a.btn,.topbar nav a.btn:hover{color:#fff}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-decoration:none;font-weight:600;padding:13px 30px;border-radius:12px;box-shadow:0 6px 20px var(--glow);transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.small-btn{padding:7px 16px;font-size:15px;border-radius:9px;margin-left:20px;box-shadow:none}
+  .hero{text-align:center;padding:72px 0 48px;background:radial-gradient(ellipse 70% 60% at 50% 0%,var(--glow),transparent)}
+  .hero img.icon{width:128px;height:128px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25))}
+  h1{font-size:56px;line-height:1.05;margin:20px auto 14px;letter-spacing:-.03em;max-width:760px}
+  h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-size:21px;color:var(--muted);margin:0 auto 30px;max-width:600px}
+  .price{color:var(--muted);font-size:15px;margin-top:14px}
+  .shot{margin:44px auto 0;max-width:880px;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:#1e1e1e;box-shadow:0 30px 70px rgba(0,0,0,.2)}
+  .shot img{display:block;width:100%;height:auto}
+  .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:36px 0}
+  .trust div{text-align:center;font-size:15px;color:var(--muted);padding:6px 10px}
+  .trust b{display:block;color:var(--text);font-size:16px}
+  section{padding:56px 0}
+  .center{text-align:center}
+  h2{font-size:36px;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+  h3{font-size:18px;margin:0 0 4px}
+  .lead{font-size:19px;color:var(--muted);max-width:640px}
+  .center .lead{margin-left:auto;margin-right:auto}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:32px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .tile{width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px;background:var(--glow)}
+  .split{background:linear-gradient(160deg,var(--glow),transparent 60%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .split .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center}
+  .split .shot{margin:0}
+  .badge{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .checks{list-style:none;padding:0;margin:20px 0 0}
+  .checks li{padding-left:28px;position:relative;margin:10px 0}
+  .checks li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .small{font-size:14px;color:var(--muted)}
+  details{border-top:1px solid var(--border);padding:16px 0}
+  details:last-of-type{border-bottom:1px solid var(--border)}
+  summary{cursor:pointer;font-weight:600;font-size:18px}
+  details p,details ul{color:var(--muted);font-size:16px}
+  footer{padding:32px 0 48px;text-align:center;font-size:14px;color:var(--muted)}
+  @media(max-width:760px){h1{font-size:38px}.tagline{font-size:18px}h2{font-size:28px}.split .grid{grid-template-columns:1fr;gap:28px}.topbar nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.png" alt="">Airwave</a>
+  <nav><a href="#channels">Channels</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#details">Policies</a><a href="/">Reclaim</a><a class="btn small-btn" href="https://buy.stripe.com/00wbJ00K6axncRR3kI0kE02">Buy</a></nav>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <img class="icon" src="icon.png" alt="Airwave app icon">
+  <h1>Faster Wi-Fi, <em>without the guesswork.</em></h1>
+  <p class="tagline">Airwave checks your home Wi-Fi from your Mac, finds what's slowing it down, and tells you exactly what to change.</p>
+  <a class="btn" href="https://buy.stripe.com/00wbJ00K6axncRR3kI0kE02">Buy Airwave</a>
+  <p class="price">Pay what you want, from $5 · One-time purchase · Free updates · macOS 15+</p>
+  <div class="shot"><img src="screenshots/overview.png" width="1600" height="970" alt="Airwave's Overview with a Wi-Fi health score of 100 and a list of findings about signal, band, channel, security, router latency and DNS"></div>
+</div></header>
+
+<div class="wrap"><div class="trust">
+  <div><b>Plain-English fixes</b>Every finding says what to change and where</div>
+  <div><b>100% on your Mac</b>No accounts, no analytics</div>
+  <div><b>No subscription</b>Pay once, keep every update</div>
+  <div><b>30-day refund</b>No questions asked</div>
+</div></div>
+
+<section id="channels" class="split"><div class="wrap"><div class="grid">
+  <div>
+    <span class="badge">Nearby &amp; channels</span>
+    <h2>Pick the clearest channel.</h2>
+    <p class="lead">See every network your Mac can hear, drawn on a channel map. Airwave scores each channel by how much your neighbours crowd it and tells you which one to set on your router.</p>
+    <ul class="checks">
+      <li>2.4, 5 and 6 GHz, at your router's real channel width</li>
+      <li>Your own access points are recognised and left out</li>
+      <li>Flags overlapping 2.4 GHz channels and too-narrow 5 GHz ones</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="screenshots/channels.png" width="1600" height="970" alt="Airwave's channel map of nearby 5 GHz networks, with the clearest 80 MHz channel block marked best" loading="lazy"></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+  <div class="center"><h2>Everything that makes Wi-Fi slow</h2><p class="lead">Airwave measures what's actually happening, then explains it like a friend who knows networking.</p></div>
+  <div class="features">
+    <div class="card"><div class="tile">📶</div><h3>Signal &amp; noise</h3><p>Live signal strength, background noise and link speed, graphed as you walk around the house.</p></div>
+    <div class="card"><div class="tile">🏠</div><h3>Room survey</h3><p>Take a short reading in each room. Airwave finds the dead zones and suggests where a mesh unit would help most.</p></div>
+    <div class="card"><div class="tile">🧭</div><h3>Wi-Fi or internet?</h3><p>Separate tests to your router and to the internet show whether the problem is your Wi-Fi or your provider.</p></div>
+    <div class="card"><div class="tile">⚡️</div><h3>Speed &amp; lag</h3><p>Apple's built-in speed test, plus a check for latency that balloons whenever someone streams (bufferbloat).</p></div>
+    <div class="card"><div class="tile">🔎</div><h3>Faster DNS</h3><p>Times your DNS against Cloudflare, Google and Quad9, and switches this Mac to a faster one in a click if it helps.</p></div>
+    <div class="card"><div class="tile">🔒</div><h3>Setup check</h3><p>Spots weak security, old Wi-Fi standards, the 2.4 GHz trap and a Mac stuck on a far-away mesh point.</p></div>
+  </div>
+</div></section>
+
+<section class="split"><div class="wrap"><div class="grid">
+  <div>
+    <span class="badge">Speed &amp; latency</span>
+    <h2>Find where the delay is.</h2>
+    <p class="lead">A healthy Wi-Fi hop to your router takes a few milliseconds. Airwave compares that with the whole trip to the internet, so you know whether to move the router or call your provider.</p>
+  </div>
+  <div class="shot"><img src="screenshots/speed.png" width="1600" height="970" alt="Airwave's Speed and Latency page comparing router and internet latency and DNS lookup times" loading="lazy"></div>
+</div></div></section>
+
+<section id="pricing" class="center" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>You choose the price</h2>
+  <p class="lead">Airwave is a one-time purchase starting at <strong>$5 USD</strong> (suggested $8). It includes all future updates, and there is no subscription.</p>
+  <p style="margin:28px 0 8px"><a class="btn" href="https://buy.stripe.com/00wbJ00K6axncRR3kI0kE02">Buy Airwave</a></p>
+  <p class="small">After checkout you get a download link and an email receipt. Payment, sales tax and receipts are handled by Stripe.<br><strong>Requires</strong> macOS 15 Sequoia or later and a Mac with Wi-Fi. Runs natively on Apple silicon and Intel Macs.</p>
+  <p class="small">Also from us: <a href="/">Reclaim</a>, which frees up disk space safely, and <a href="/headroom/">Headroom</a>, which shows what's using your memory and CPU.</p>
+</div></section>
+
+<section id="details" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>Policies &amp; support</h2>
+  <details id="refunds"><summary>Refund policy</summary><p>If Airwave doesn't work for you, email us within <strong>30 days</strong> of purchase and we'll refund you in full. No questions asked.</p></details>
+  <details id="contact"><summary>Contact &amp; support</summary><p>Questions, problems or refund requests: <a href="mailto:support@reclaimdiskspace.com">support@reclaimdiskspace.com</a>. We usually reply within two business days.</p></details>
+  <details id="location"><summary>Why does Airwave ask for Location Services?</summary><p>macOS only lets apps see Wi-Fi network names and access point IDs if they have Location Services access, because those can reveal where you are. Airwave needs them to tell your access points from your neighbours'. It never asks for your actual location, and nothing leaves your Mac. Airwave still works without it, with less precise channel and mesh advice.</p></details>
+  <details id="terms"><summary>Terms of sale</summary><ul>
+    <li>Your purchase gives you a personal license to use Airwave on Macs you own or control.</li>
+    <li>Airwave only changes your Mac's settings when you click a button to do so (reconnecting Wi-Fi or changing DNS). It never changes your router; it tells you what to change there.</li>
+    <li>Airwave is provided "as is", without warranties of any kind, to the extent the law allows.</li>
+    <li>We may update these terms. The version on this page applies to new purchases.</li></ul></details>
+  <details id="privacy"><summary>Privacy</summary><ul>
+    <li>The Airwave app runs entirely on your Mac. It doesn't collect analytics or send anything about your network anywhere. Its tests contact your router, public DNS servers (Cloudflare, Google, Quad9) and Apple's speed test servers, the same way your Mac's built-in tools do.</li>
+    <li>This website uses <a href="https://www.goatcounter.com">GoatCounter</a>, a privacy-friendly visit counter. It sets no cookies and doesn't store your IP address or any personal information.</li>
+    <li>We also run our own visit counter that works the same way: no cookies, and your IP address is never stored (it is only used, with your browser type, to count a visit once per day). It records the page, where you came from (including any campaign tags in the link), your browser and device type, which outside links you click, and whether a visit ended in a purchase.</li>
+    <li>When you buy, Stripe processes your payment and receives your email and payment details under <a href="https://stripe.com/privacy">Stripe's privacy policy</a>. We only receive your email and order details so we can send your download and support you.</li></ul></details>
+</div></section>
+
+<footer><div class="wrap"><a href="/">Reclaim</a> · <a href="/headroom/">Headroom</a> · <a href="/guides/">Mac guides</a><br>© 2026 Airwave · Made for the Mac</div></footer>
+<script>
+  function openHash(){var e=document.querySelector(location.hash||'#none');if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}}
+  addEventListener('hashchange',openHash);openHash();
+</script>
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
+<script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
