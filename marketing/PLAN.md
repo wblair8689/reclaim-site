@@ -58,6 +58,17 @@ Targets are goals to steer by, not promises. Replace them with real numbers once
 | 2. Win and refresh | Mar – May 2027 | Update guides when macOS changes. Improve those with traffic but few purchases. Add comparison pages only if honest | Steady purchases from search each week |
 | 3. Widen | From Jun 2027 | Decide on HeyCatch social vs the hub; consider a Mac App Store listing or other channels | Per-source purchase comparison done |
 
+## Headroom (second product, same site)
+
+Headroom (reclaimdiskspace.com/headroom/) is a Mac app that shows which apps use memory and CPU, quits or restarts them, and warns before the Mac slows down (memory, swap, heat, disk). Same price (pay what you want from $5, one-time), same Stripe flow, and the same hub project: it is not a separate project because it has no domain of its own. Told apart in the hub by page path (`/headroom/…`) and by the `product` property on the `purchase` event (`reclaim` or `headroom`, since Nov 28, 2026).
+
+- **Audience:** people whose Mac feels slow, fans spin, or an app is "not responding"; developers watching Xcode, Docker and browsers eat memory. They search "why is my Mac slow", "what is using memory on Mac", "memory pressure", "kernel_task high CPU".
+- **Goal:** the same as Reclaim's: organic search sales. Judge it on `purchase` events with `product: headroom`.
+- **Cross-sell:** each product links the other (Reclaim for a full disk, Headroom for a slow Mac). A slow Mac is often a full disk, so link guides both ways where it is honest.
+- **First guides to write** (verify against real search demand first): how to see what's using memory on a Mac; what memory pressure means in Activity Monitor; why kernel_task uses so much CPU; how to tell if your Mac is swapping and what to do; why a Mac gets hot and the fans run.
+- **Rules:** the accuracy and honest-claims rules above apply. Never promise a speed-up; say what Headroom shows and what it quits. Say it is light (about 0.2% CPU and 18 MB while hidden) only as measured.
+- **Not yet:** Headroom's app code is only in local git (no GitHub repo), so the hub can't read its commits for announcements. Add the repo when it exists.
+
 ## Guide ideas (verify each against real search demand first)
 
 - How to find the largest files on a Mac
