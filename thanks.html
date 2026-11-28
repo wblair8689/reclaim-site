@@ -91,7 +91,7 @@
   // Count the purchase once per tab, so a reload isn't a second sale.
   addEventListener("load", function () {
     try { if (sessionStorage.getItem("mk_purchased")) return; sessionStorage.setItem("mk_purchased", "1"); } catch (e) {}
-    if (window.mkt) mkt.track("purchase");
+    if (window.mkt) mkt.track("purchase", { product: "reclaim" });
   });
 </script>
 </body>

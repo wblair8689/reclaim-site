@@ -85,6 +85,14 @@
 </section>
 </div>
 <footer><div class="wrap">© 2026 Headroom · Made for the Mac</div></footer>
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
 <script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+  // Count the purchase once per tab, so a reload isn't a second sale.
+  addEventListener("load", function () {
+    try { if (sessionStorage.getItem("mk_purchased")) return; sessionStorage.setItem("mk_purchased", "1"); } catch (e) {}
+    if (window.mkt) mkt.track("purchase", { product: "headroom" });
+  });
+</script>
 </body>
 </html>
