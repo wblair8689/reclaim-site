@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to See What&#x27;s Using Memory on Your Mac</title>
+<meta name="description" content="Find the apps eating your Mac&#x27;s memory with Activity Monitor, read the numbers correctly, and quit or fix the ones that don&#x27;t belong.">
+<link rel="canonical" href="https://reclaimdiskspace.com/guides/what-is-using-memory-on-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Reclaim">
+<meta property="og:title" content="How to See What&#x27;s Using Memory on Your Mac">
+<meta property="og:description" content="Find the apps eating your Mac&#x27;s memory with Activity Monitor, read the numbers correctly, and quit or fix the ones that don&#x27;t belong.">
+<meta property="og:url" content="https://reclaimdiskspace.com/guides/what-is-using-memory-on-mac/">
+<meta property="og:image" content="https://reclaimdiskspace.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to see what's using memory on your Mac", "description": "Find the apps eating your Mac's memory with Activity Monitor, read the numbers correctly, and quit or fix the ones that don't belong.", "url": "https://reclaimdiskspace.com/guides/what-is-using-memory-on-mac/", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "image": "https://reclaimdiskspace.com/og-image.png", "author": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/"}, "publisher": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/", "logo": {"@type": "ImageObject", "url": "https://reclaimdiskspace.com/icon.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Reclaim", "item": "https://reclaimdiskspace.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://reclaimdiskspace.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to see what's using memory on your Mac", "item": "https://reclaimdiskspace.com/guides/what-is-using-memory-on-mac/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I check memory usage on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Open Activity Monitor, click the Memory tab and sort by the Memory column. The panel at the bottom shows memory pressure, memory used, cached files and swap used for the whole Mac."}}, {"@type": "Question", "name": "Why does my Mac use so much memory when I'm barely doing anything?", "acceptedAnswer": {"@type": "Answer", "text": "macOS uses spare memory to cache files and gives it back when an app needs it, so high memory used is normal. Look at the memory pressure graph and swap used instead: if pressure stays green, there is no problem."}}, {"@type": "Question", "name": "Is it safe to quit processes in Activity Monitor?", "acceptedAnswer": {"@type": "Answer", "text": "Quitting your own apps is safe, but unsaved work is lost on Force Quit. Leave processes you don't recognize alone, since many belong to macOS and quitting some can log you out or freeze the display."}}]}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/guides/guide.css">
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/"><img src="/icon.png" alt="">Reclaim</a>
+  <nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/headroom/">Headroom</a><a class="btn" href="https://buy.stripe.com/5kQ5kC1Oa34VeZZdZm0kE00">Buy</a></nav>
+</div></div>
+<main class="wrap"><article>
+<div class="crumbs"><a href="/">Reclaim</a> › <a href="/guides/">Guides</a></div>
+<h1>How to see what&#x27;s using memory on your Mac</h1>
+<p class="intro">Your Mac feels slow, the fans are loud, or an app says it&#x27;s low on memory. Before you buy anything or reinstall anything, find out what is actually using the memory. It takes two minutes.</p>
+<p class="meta">Updated November 28, 2026</p>
+<div class="tldr"><p><strong>Short answer:</strong> Open Activity Monitor (Applications › Utilities), click the Memory tab and sort by the Memory column. The top entries are your biggest users. Browsers and chat apps run many helper processes, so add them up by app before you decide what to quit.</p></div>
+<h2>Open Activity Monitor</h2>
+<ol>
+<li>Open <strong>Activity Monitor</strong>: press Command-Space, type its name and press Return. It also lives in <strong>Applications › Utilities</strong>.</li>
+<li>Click the <strong>Memory</strong> tab at the top.</li>
+<li>Click the <strong>Memory</strong> column heading so the biggest users are at the top. Click again if the biggest are at the bottom.</li>
+</ol>
+<p>Each row is one process. The <strong>Memory</strong> column is how much that process is holding. The panel along the bottom summarizes the whole Mac: <strong>Memory Pressure</strong> (a graph), <strong>Physical Memory</strong>, <strong>Memory Used</strong>, <strong>Cached Files</strong> and <strong>Swap Used</strong>. Our <a href="/guides/memory-pressure-on-mac/">memory pressure guide</a> explains how to read that graph.</p>
+
+<h2>Add up the helpers</h2>
+<p>Many apps split their work across several processes. A browser might show up as the main app plus a dozen entries named something like <code>Helper (Renderer)</code>, one per tab or extension. Chat and note-taking apps built on web technology do the same. No single row looks alarming, but together they can use several gigabytes.</p>
+<p>To see the real total for an app, sort by name instead and add the rows that belong to it, or type the app's name in the search box at the top right of Activity Monitor. Browsers also have their own list: in Chrome, choose <strong>Window › Task Manager</strong> to see memory per tab and extension.</p>
+
+<h2>What is normal, and what isn't</h2>
+<ul>
+<li><strong>Large Memory Used is normal.</strong> macOS deliberately fills spare memory with files you might need again (that's <strong>Cached Files</strong>) and gives it back the moment an app asks. Free memory is not something to maximize.</li>
+<li><strong>One process that keeps growing</strong> is the thing to look for. If an app's number climbs steadily the longer it runs and never drops, it may have a memory leak. Quitting and reopening that app resets it.</li>
+<li><strong>Many large apps at once</strong> are simply too much for the memory you have. That's a habits problem, not a fault.</li>
+</ul>
+
+<h2>How to quit what you don't need</h2>
+<ol>
+<li>Try the normal route first: switch to the app and quit it with Command-Q, so it can save your work.</li>
+<li>If it isn't responding, select it in Activity Monitor, click the <strong>X</strong> button in the toolbar and choose <strong>Quit</strong>. Use <strong>Force Quit</strong> only if Quit does nothing, because unsaved work in that app is lost.</li>
+<li>Leave processes you don't recognize alone unless you've looked them up. Many belong to macOS itself, and quitting some can log you out or freeze the display.</li>
+</ol>
+
+<h2>Stop things from starting every time</h2>
+<p>Open <strong>System Settings › General › Login Items &amp; Extensions</strong>. Apps listed under <strong>Open at Login</strong> start whenever you sign in. Remove the ones you don't need, and check <strong>Allow in the Background</strong> for helpers you didn't know were running.</p>
+
+<h2>If memory is still tight</h2>
+<ul>
+<li><strong>Restart the Mac</strong> now and then. It clears processes that have grown over weeks of uptime.</li>
+<li><strong>Close tabs and windows</strong> you aren't using. Each tab can hold a few hundred megabytes.</li>
+<li><strong>Keep some disk space free.</strong> When memory runs out, macOS uses the disk as overflow (swap). A nearly full disk makes that worse. See <a href="/guides/free-up-space-on-mac/">how to free up space on a Mac</a>.</li>
+<li><strong>Memory can't be added later on Macs with Apple silicon.</strong> It's part of the chip, so if you regularly run out, the choice is working differently or buying a Mac with more next time.</li>
+</ul>
+<h2>Common questions</h2>
+<h3>How do I check memory usage on a Mac?</h3>
+<p>Open Activity Monitor, click the Memory tab and sort by the Memory column. The panel at the bottom shows memory pressure, memory used, cached files and swap used for the whole Mac.</p>
+<h3>Why does my Mac use so much memory when I&#x27;m barely doing anything?</h3>
+<p>macOS uses spare memory to cache files and gives it back when an app needs it, so high memory used is normal. Look at the memory pressure graph and swap used instead: if pressure stays green, there is no problem.</p>
+<h3>Is it safe to quit processes in Activity Monitor?</h3>
+<p>Quitting your own apps is safe, but unsaved work is lost on Force Quit. Leave processes you don&#x27;t recognize alone, since many belong to macOS and quitting some can log you out or freeze the display.</p>
+<div class="cta">
+  <h2>See it live with Headroom</h2>
+  <p>Headroom is a small Mac app that lists your apps by memory and CPU use, groups each app's helper processes together, lets you quit or restart them, and warns you before memory, swap, disk or heat becomes a problem. It runs entirely on your Mac. One-time purchase from $5.</p>
+  <a class="btn" href="/headroom/">See Headroom</a>
+</div>
+<p class="related"><strong>More guides:</strong> <a href="/guides/memory-pressure-on-mac/">Memory pressure on a Mac</a> · <a href="/guides/kernel-task-high-cpu-mac/">kernel_task using so much CPU</a> · <a href="/guides/free-up-space-on-mac/">Free up space on Mac</a></p>
+</article></main>
+<footer><div class="wrap"><a href="/">Reclaim</a> · <a href="/guides/">Guides</a> · <a href="/headroom/">Headroom</a> · <a href="/#details">Policies &amp; support</a><br>© 2026 Reclaim · Made for the Mac</div></footer>
+<script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

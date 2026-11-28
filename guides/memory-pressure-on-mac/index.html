@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Memory Pressure Means on a Mac (Green, Yellow, Red)</title>
+<meta name="description" content="Read the Memory Pressure graph in Activity Monitor: what green, yellow and red mean, how swap fits in, and what to do when it turns yellow or red.">
+<link rel="canonical" href="https://reclaimdiskspace.com/guides/memory-pressure-on-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Reclaim">
+<meta property="og:title" content="What Memory Pressure Means on a Mac (Green, Yellow, Red)">
+<meta property="og:description" content="Read the Memory Pressure graph in Activity Monitor: what green, yellow and red mean, how swap fits in, and what to do when it turns yellow or red.">
+<meta property="og:url" content="https://reclaimdiskspace.com/guides/memory-pressure-on-mac/">
+<meta property="og:image" content="https://reclaimdiskspace.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What memory pressure means on a Mac", "description": "Read the Memory Pressure graph in Activity Monitor: what green, yellow and red mean, how swap fits in, and what to do when it turns yellow or red.", "url": "https://reclaimdiskspace.com/guides/memory-pressure-on-mac/", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "image": "https://reclaimdiskspace.com/og-image.png", "author": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/"}, "publisher": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/", "logo": {"@type": "ImageObject", "url": "https://reclaimdiskspace.com/icon.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Reclaim", "item": "https://reclaimdiskspace.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://reclaimdiskspace.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "What memory pressure means on a Mac", "item": "https://reclaimdiskspace.com/guides/memory-pressure-on-mac/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is memory pressure on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Memory pressure is the graph in Activity Monitor's Memory tab that shows how hard macOS is working to supply memory. Green means memory is available, yellow means macOS is working harder to make room, and red means the Mac needs more memory than it has."}}, {"@type": "Question", "name": "Is yellow memory pressure bad?", "acceptedAnswer": {"@type": "Answer", "text": "A short yellow spell during heavy work is normal. Yellow that stays for a long time means you're asking a lot of your memory, and it's worth closing apps or tabs."}}, {"@type": "Question", "name": "Why is Swap Used high on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "macOS moves data you aren't using onto the disk when memory runs short. A little swap is normal. Gigabytes of swap that keep growing, together with yellow or red pressure, mean you're using more memory than your Mac has."}}]}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/guides/guide.css">
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/"><img src="/icon.png" alt="">Reclaim</a>
+  <nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/headroom/">Headroom</a><a class="btn" href="https://buy.stripe.com/5kQ5kC1Oa34VeZZdZm0kE00">Buy</a></nav>
+</div></div>
+<main class="wrap"><article>
+<div class="crumbs"><a href="/">Reclaim</a> › <a href="/guides/">Guides</a></div>
+<h1>What memory pressure means on a Mac</h1>
+<p class="intro">Activity Monitor shows a lot of memory numbers, and most of them are alarming in the wrong way. One graph tells you whether your Mac is actually short of memory: memory pressure.</p>
+<p class="meta">Updated November 28, 2026</p>
+<div class="tldr"><p><strong>Short answer:</strong> Memory pressure is the graph at the bottom of Activity Monitor&#x27;s Memory tab. Green means your Mac has the memory it needs. Yellow means macOS is working harder to make room. Red means it needs more than it has and is leaning on the disk. Judge your Mac by this graph, not by how much memory is used.</p></div>
+<h2>Where to find it</h2>
+<ol>
+<li>Open <strong>Activity Monitor</strong> (Command-Space, type its name, Return).</li>
+<li>Click the <strong>Memory</strong> tab.</li>
+<li>Look at the <strong>Memory Pressure</strong> graph at the bottom, next to <strong>Physical Memory</strong>, <strong>Memory Used</strong>, <strong>Cached Files</strong> and <strong>Swap Used</strong>.</li>
+</ol>
+
+<h2>What the colors mean</h2>
+<ul>
+<li><strong>Green:</strong> memory is available. Your Mac is fine, even if Memory Used looks high.</li>
+<li><strong>Yellow:</strong> memory is still available, but macOS is working to make it so, mainly by compressing memory that isn't in active use. Short yellow spells while you do something heavy are normal. Yellow that stays is a sign you're asking too much of the Mac.</li>
+<li><strong>Red:</strong> the Mac needs more memory than it has. It leans on the disk as overflow, apps stall and the whole machine feels sluggish. Act on this one.</li>
+</ul>
+<p>The graph's height, not just its color, tells you how hard the memory system is working over time. Watch it for a few minutes while you work rather than judging from one glance.</p>
+
+<h2>Why high memory use isn't the problem</h2>
+<p>macOS puts spare memory to work holding files and data you might need again, and hands it back the instant an app asks. So <strong>Memory Used</strong> and <strong>Cached Files</strong> can look nearly full on a healthy Mac. A Mac with green pressure and little or no swap is doing its job.</p>
+
+<h2>What swap is</h2>
+<p>When memory runs short, macOS moves data you aren't using right now onto the disk. That's <strong>swap</strong>, and <strong>Swap Used</strong> shows how much. A little swap is normal. Gigabytes of swap, growing while you work, together with yellow or red pressure, means the Mac is constantly shuffling data back and forth. That shuffling is the usual reason a Mac feels slow. Swap lives on your startup disk, so a nearly full disk makes it worse. See <a href="/guides/free-up-space-on-mac/">how to free up space on a Mac</a>.</p>
+
+<h2>What to do when it's yellow or red</h2>
+<ol>
+<li>Sort the Memory tab by the Memory column and find the biggest users. Remember to add up helper processes: see <a href="/guides/what-is-using-memory-on-mac/">what's using memory on a Mac</a>.</li>
+<li>Quit apps you aren't using (Command-Q), and close browser tabs and windows.</li>
+<li>If one process is huge and keeps growing, quit and reopen that app.</li>
+<li>Restart the Mac if it has been running for weeks and pressure goes red soon after you start working.</li>
+<li>If it keeps happening with your normal work, you need a lighter workflow or a Mac with more memory. On Apple silicon Macs memory can't be added later.</li>
+</ol>
+<h2>Common questions</h2>
+<h3>What is memory pressure on a Mac?</h3>
+<p>Memory pressure is the graph in Activity Monitor&#x27;s Memory tab that shows how hard macOS is working to supply memory. Green means memory is available, yellow means macOS is working harder to make room, and red means the Mac needs more memory than it has.</p>
+<h3>Is yellow memory pressure bad?</h3>
+<p>A short yellow spell during heavy work is normal. Yellow that stays for a long time means you&#x27;re asking a lot of your memory, and it&#x27;s worth closing apps or tabs.</p>
+<h3>Why is Swap Used high on my Mac?</h3>
+<p>macOS moves data you aren&#x27;t using onto the disk when memory runs short. A little swap is normal. Gigabytes of swap that keep growing, together with yellow or red pressure, mean you&#x27;re using more memory than your Mac has.</p>
+<div class="cta">
+  <h2>See it live with Headroom</h2>
+  <p>Headroom is a small Mac app that lists your apps by memory and CPU use, groups each app's helper processes together, lets you quit or restart them, and warns you before memory, swap, disk or heat becomes a problem. It runs entirely on your Mac. One-time purchase from $5.</p>
+  <a class="btn" href="/headroom/">See Headroom</a>
+</div>
+<p class="related"><strong>More guides:</strong> <a href="/guides/what-is-using-memory-on-mac/">What&#x27;s using memory on a Mac</a> · <a href="/guides/kernel-task-high-cpu-mac/">kernel_task using so much CPU</a> · <a href="/guides/free-up-space-on-mac/">Free up space on Mac</a></p>
+</article></main>
+<footer><div class="wrap"><a href="/">Reclaim</a> · <a href="/guides/">Guides</a> · <a href="/headroom/">Headroom</a> · <a href="/#details">Policies &amp; support</a><br>© 2026 Reclaim · Made for the Mac</div></footer>
+<script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Is kernel_task Using So Much CPU on My Mac?</title>
+<meta name="description" content="kernel_task using a huge share of your CPU usually means your Mac is trying to cool down. Here&#x27;s how to find the cause and what to try.">
+<link rel="canonical" href="https://reclaimdiskspace.com/guides/kernel-task-high-cpu-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Reclaim">
+<meta property="og:title" content="Why Is kernel_task Using So Much CPU on My Mac?">
+<meta property="og:description" content="kernel_task using a huge share of your CPU usually means your Mac is trying to cool down. Here&#x27;s how to find the cause and what to try.">
+<meta property="og:url" content="https://reclaimdiskspace.com/guides/kernel-task-high-cpu-mac/">
+<meta property="og:image" content="https://reclaimdiskspace.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why is kernel_task using so much CPU?", "description": "kernel_task using a huge share of your CPU usually means your Mac is trying to cool down. Here's how to find the cause and what to try.", "url": "https://reclaimdiskspace.com/guides/kernel-task-high-cpu-mac/", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "image": "https://reclaimdiskspace.com/og-image.png", "author": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/"}, "publisher": {"@type": "Organization", "name": "Reclaim", "url": "https://reclaimdiskspace.com/", "logo": {"@type": "ImageObject", "url": "https://reclaimdiskspace.com/icon.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Reclaim", "item": "https://reclaimdiskspace.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://reclaimdiskspace.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Why is kernel_task using so much CPU?", "item": "https://reclaimdiskspace.com/guides/kernel-task-high-cpu-mac/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I quit kernel_task?", "acceptedAnswer": {"@type": "Answer", "text": "No. kernel_task is the macOS kernel and can't be quit. If its CPU use is high, fix the cause, which is usually heat, a busy app or a faulty accessory."}}, {"@type": "Question", "name": "Is high kernel_task CPU a virus?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. kernel_task is part of macOS, and high use is most often the system limiting processor time to cool the Mac down. Look for a hot Mac, a very busy app, blocked vents or a faulty accessory first."}}, {"@type": "Question", "name": "Does kernel_task slow down my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "The slowdown comes from the heat or load that makes kernel_task busy. When it takes processor time to cool things down, your apps get less of it, so the Mac feels slow until it cools."}}]}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/guides/guide.css">
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/"><img src="/icon.png" alt="">Reclaim</a>
+  <nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/headroom/">Headroom</a><a class="btn" href="https://buy.stripe.com/5kQ5kC1Oa34VeZZdZm0kE00">Buy</a></nav>
+</div></div>
+<main class="wrap"><article>
+<div class="crumbs"><a href="/">Reclaim</a> › <a href="/guides/">Guides</a></div>
+<h1>Why is kernel_task using so much CPU?</h1>
+<p class="intro">You open Activity Monitor because the Mac is slow and loud, and the biggest entry on the CPU tab is a process called kernel_task. It looks like the culprit. Usually it&#x27;s a symptom.</p>
+<p class="meta">Updated November 28, 2026</p>
+<div class="tldr"><p><strong>Short answer:</strong> kernel_task is macOS itself. When it uses a lot of CPU, it is often deliberately taking processor time away from your apps to keep the Mac from overheating. Find what&#x27;s making the Mac hot (a busy app, a hot room, blocked vents, a faulty accessory), fix that, and kernel_task settles by itself. You can&#x27;t and shouldn&#x27;t quit it.</p></div>
+<h2>What kernel_task is</h2>
+<p><code>kernel_task</code> is the core of macOS: the kernel, doing system work for every app. It can't be quit, and it's supposed to be there. Among other jobs, it helps manage the Mac's temperature. When the processor gets too hot, it makes the processor less available to the apps that are working it hard, so the machine cools down. That shows up as kernel_task using a large share of CPU while your own apps slow down.</p>
+<p>So a high kernel_task number most often means <strong>your Mac is hot</strong>, not that kernel_task is broken. Treat it as a heat problem first.</p>
+
+<h2>Step 1: See what's working the CPU</h2>
+<ol>
+<li>Open <strong>Activity Monitor</strong> and click the <strong>CPU</strong> tab.</li>
+<li>Sort by the <strong>% CPU</strong> column. Look for an app or helper process that's been near the top for a long time.</li>
+<li>Quit it (Command-Q in the app) or select it in Activity Monitor, click the <strong>X</strong> button and choose <strong>Quit</strong>. Use <strong>Force Quit</strong> only if it won't respond; unsaved work is lost.</li>
+</ol>
+<p>Video calls, screen sharing, video editing, games, a browser tab running a script, or a stuck sync or backup are common reasons. If kernel_task drops once the heavy app is gone, you've found it.</p>
+
+<h2>Step 2: Give the Mac a chance to cool</h2>
+<ul>
+<li><strong>Check airflow.</strong> Use the Mac on a hard, flat surface rather than a bed or a lap, and make sure vents aren't blocked or clogged with dust.</li>
+<li><strong>Mind the room.</strong> A hot room, direct sun, or a closed case works against the cooling.</li>
+<li><strong>Take a break from heavy work</strong> for ten or fifteen minutes with the lid open, then look again.</li>
+</ul>
+
+<h2>Step 3: Check what's plugged in</h2>
+<p>A faulty or low-quality USB hub, charger, cable or external display can cause kernel_task to spike. Unplug everything except power, see whether the CPU settles, then reconnect devices one at a time. If the problem comes back with one device, that's the one to replace or leave out.</p>
+
+<h2>Step 4: Restart, then update</h2>
+<ol>
+<li>Restart the Mac. This clears stuck processes and resets the temperature management.</li>
+<li>Install pending updates in <strong>System Settings › General › Software Update</strong>. macOS updates sometimes fix thermal or accessory problems.</li>
+<li>On an Intel Mac, Apple also documents resetting the SMC (the chip that manages power and fans) for temperature problems. Macs with Apple silicon have no SMC reset; a normal restart does the job.</li>
+</ol>
+
+<h2>When it keeps happening</h2>
+<p>If kernel_task is high on a cool Mac with nothing demanding running, and it survives a restart with all accessories unplugged, the cause could be hardware: a failing fan, a clogged cooling system or a battery or sensor fault. Apple Support or an authorized repair provider can run diagnostics. Don't try to disable kernel_task or hunt for tricks to stop it; the temperature protection is there to keep the Mac from damaging itself.</p>
+<h2>Common questions</h2>
+<h3>Can I quit kernel_task?</h3>
+<p>No. kernel_task is the macOS kernel and can&#x27;t be quit. If its CPU use is high, fix the cause, which is usually heat, a busy app or a faulty accessory.</p>
+<h3>Is high kernel_task CPU a virus?</h3>
+<p>Usually not. kernel_task is part of macOS, and high use is most often the system limiting processor time to cool the Mac down. Look for a hot Mac, a very busy app, blocked vents or a faulty accessory first.</p>
+<h3>Does kernel_task slow down my Mac?</h3>
+<p>The slowdown comes from the heat or load that makes kernel_task busy. When it takes processor time to cool things down, your apps get less of it, so the Mac feels slow until it cools.</p>
+<div class="cta">
+  <h2>See it live with Headroom</h2>
+  <p>Headroom is a small Mac app that lists your apps by memory and CPU use, groups each app's helper processes together, lets you quit or restart them, and warns you before memory, swap, disk or heat becomes a problem. It runs entirely on your Mac. One-time purchase from $5.</p>
+  <a class="btn" href="/headroom/">See Headroom</a>
+</div>
+<p class="related"><strong>More guides:</strong> <a href="/guides/memory-pressure-on-mac/">Memory pressure on a Mac</a> · <a href="/guides/what-is-using-memory-on-mac/">What&#x27;s using memory on a Mac</a> · <a href="/guides/free-up-space-on-mac/">Free up space on Mac</a></p>
+</article></main>
+<footer><div class="wrap"><a href="/">Reclaim</a> · <a href="/guides/">Guides</a> · <a href="/headroom/">Headroom</a> · <a href="/#details">Policies &amp; support</a><br>© 2026 Reclaim · Made for the Mac</div></footer>
+<script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
