@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headroom — see what's slowing your Mac down</title>
+<meta name="description" content="Headroom shows which apps are using your Mac's memory and CPU, lets you quit or restart them, and warns you before the Mac runs out of memory or overheats. One-time purchase from $5.">
+<link rel="canonical" href="https://reclaimdiskspace.com/headroom/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Headroom">
+<meta property="og:title" content="Headroom — see what's slowing your Mac down">
+<meta property="og:description" content="See which apps are using your Mac's memory and CPU, quit or restart them, and get a warning before the Mac slows down.">
+<meta property="og:url" content="https://reclaimdiskspace.com/headroom/">
+<meta property="og:image" content="https://reclaimdiskspace.com/headroom/screenshots/overview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Headroom", "description": "Headroom shows which apps are using your Mac's memory and CPU, lets you quit or restart them, and warns you before the Mac runs out of memory or overheats.", "url": "https://reclaimdiskspace.com/headroom/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 15 or later", "softwareVersion": "1.0", "offers": {"@type": "Offer", "price": "5.00", "priceCurrency": "USD", "url": "https://reclaimdiskspace.com/headroom/", "availability": "https://schema.org/InStock"}}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--bg:#fff;--surface:#f5f6f8;--text:#1d1f23;--muted:#5c6370;--border:#e3e5e9;--accent:#2f6fde;--accent2:#7a5af8;--accent-text:#fff;--glow:rgba(47,111,222,.14);--bar:rgba(255,255,255,.8)}
+  @media (prefers-color-scheme:dark){:root{--bg:#101114;--surface:#1b1d22;--text:#eceef1;--muted:#a2a8b3;--border:#2c2f36;--accent:#5b92f0;--accent2:#9b84ff;--accent-text:#0d1220;--glow:rgba(91,146,240,.18);--bar:rgba(16,17,20,.8)}}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px}
+  .topbar{position:sticky;top:0;z-index:10;background:var(--bar);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--text);text-decoration:none}
+  .brand img{width:28px;height:28px}
+  .topbar nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:20px}
+  .topbar nav a:hover{color:var(--text)}
+  .topbar nav a.btn,.topbar nav a.btn:hover{color:#fff}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-decoration:none;font-weight:600;padding:13px 30px;border-radius:12px;box-shadow:0 6px 20px var(--glow);transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.small-btn{padding:7px 16px;font-size:15px;border-radius:9px;margin-left:20px;box-shadow:none}
+  .hero{text-align:center;padding:72px 0 48px;background:radial-gradient(ellipse 70% 60% at 50% 0%,var(--glow),transparent)}
+  .hero img.icon{width:128px;height:128px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25))}
+  h1{font-size:56px;line-height:1.05;margin:20px auto 14px;letter-spacing:-.03em;max-width:760px}
+  h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-size:21px;color:var(--muted);margin:0 auto 30px;max-width:600px}
+  .price{color:var(--muted);font-size:15px;margin-top:14px}
+  .shot{margin:44px auto 0;max-width:880px;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:#1e1e1e;box-shadow:0 30px 70px rgba(0,0,0,.2)}
+  .shot img{display:block;width:100%;height:auto}
+  .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:36px 0}
+  .trust div{text-align:center;font-size:15px;color:var(--muted);padding:6px 10px}
+  .trust b{display:block;color:var(--text);font-size:16px}
+  section{padding:56px 0}
+  .center{text-align:center}
+  h2{font-size:36px;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+  h3{font-size:18px;margin:0 0 4px}
+  .lead{font-size:19px;color:var(--muted);max-width:640px}
+  .center .lead{margin-left:auto;margin-right:auto}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:32px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .tile{width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px;background:var(--glow)}
+  .split{background:linear-gradient(160deg,var(--glow),transparent 60%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .split .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center}
+  .split .shot{margin:0}
+  .badge{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .checks{list-style:none;padding:0;margin:20px 0 0}
+  .checks li{padding-left:28px;position:relative;margin:10px 0}
+  .checks li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .small{font-size:14px;color:var(--muted)}
+  details{border-top:1px solid var(--border);padding:16px 0}
+  details:last-of-type{border-bottom:1px solid var(--border)}
+  summary{cursor:pointer;font-weight:600;font-size:18px}
+  details p,details ul{color:var(--muted);font-size:16px}
+  footer{padding:32px 0 48px;text-align:center;font-size:14px;color:var(--muted)}
+  @media(max-width:760px){h1{font-size:38px}.tagline{font-size:18px}h2{font-size:28px}.split .grid{grid-template-columns:1fr;gap:28px}.topbar nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.png" alt="">Headroom</a>
+  <nav><a href="#apps">Apps</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#details">Policies</a><a href="/">Reclaim</a><a class="btn small-btn" href="https://buy.stripe.com/28E28q9gCfRHeZZ4oM0kE01">Buy</a></nav>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <img class="icon" src="icon.png" alt="Headroom app icon">
+  <h1>Know what's slowing your Mac <em>before it does.</em></h1>
+  <p class="tagline">Headroom shows which apps are eating memory and CPU, lets you quit or restart them in one click, and warns you before your Mac starts to crawl.</p>
+  <a class="btn" href="https://buy.stripe.com/28E28q9gCfRHeZZ4oM0kE01">Buy Headroom</a>
+  <p class="price">Pay what you want, from $5 · One-time purchase · Free updates · macOS 15+</p>
+  <div class="shot"><img src="screenshots/overview.png" width="1600" height="970" alt="Headroom's Overview warning that the Mac is low on memory, with buttons to restart or quit the app using the most"></div>
+</div></header>
+
+<div class="wrap"><div class="trust">
+  <div><b>Featherweight</b>About 0.2% CPU when its window is closed</div>
+  <div><b>100% on your Mac</b>No accounts, no analytics</div>
+  <div><b>No subscription</b>Pay once, keep every update</div>
+  <div><b>30-day refund</b>No questions asked</div>
+</div></div>
+
+<section id="apps" class="split"><div class="wrap"><div class="grid">
+  <div>
+    <span class="badge">Apps &amp; processes</span>
+    <h2>Every app, with its real cost.</h2>
+    <p class="lead">Headroom groups each app's helper processes together, so you see what Chrome or Slack really uses, not dozens of mystery entries.</p>
+    <ul class="checks">
+      <li>Memory measured the same way Activity Monitor does</li>
+      <li>Quit, force quit or restart an app right from the list</li>
+      <li>System processes are protected, so you can't quit something important by accident</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="screenshots/apps.png" width="1600" height="970" alt="Headroom's Apps list sorted by memory, with CPU, memory, process count and Restart and Quit buttons" loading="lazy"></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+  <div class="center"><h2>Keep your Mac feeling fast</h2><p class="lead">Everything Activity Monitor shows, explained in plain English, plus a warning when it matters.</p></div>
+  <div class="features">
+    <div class="card"><div class="tile">🧠</div><h3>Memory at a glance</h3><p>See how much memory is in use, how much is compressed, and how hard macOS is working to keep up.</p></div>
+    <div class="card"><div class="tile">⚡️</div><h3>CPU hogs</h3><p>Spot the app or process keeping your processor busy, and stop it.</p></div>
+    <div class="card"><div class="tile">🔁</div><h3>Swap watch</h3><p>Tells you when your Mac is constantly swapping to disk, the usual reason it feels slow.</p></div>
+    <div class="card"><div class="tile">🔔</div><h3>Early warnings</h3><p>Get a notification with Quit and Restart buttons when memory runs low, an app hogs the CPU for minutes, the disk fills up, or the Mac overheats.</p></div>
+    <div class="card"><div class="tile">⚙️</div><h3>Background items</h3><p>See the helpers and background apps running without a window.</p></div>
+    <div class="card"><div class="tile">🪶</div><h3>Light by design</h3><p>Reads stats straight from macOS and slows down when hidden, so Headroom never becomes the problem.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing" class="center" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>You choose the price</h2>
+  <p class="lead">Headroom is a one-time purchase starting at <strong>$5 USD</strong> (suggested $8). It includes all future updates, and there is no subscription.</p>
+  <p style="margin:28px 0 8px"><a class="btn" href="https://buy.stripe.com/28E28q9gCfRHeZZ4oM0kE01">Buy Headroom</a></p>
+  <p class="small">After checkout you get a download link and an email receipt. Payment, sales tax and receipts are handled by Stripe.<br><strong>Requires</strong> macOS 15 Sequoia or later. Runs natively on Apple silicon and Intel Macs.</p>
+  <p class="small">Also from us: <a href="/">Reclaim</a>, which finds what's filling your Mac's disk and clears it out safely.</p>
+</div></section>
+
+<section id="details" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>Policies &amp; support</h2>
+  <details id="refunds"><summary>Refund policy</summary><p>If Headroom doesn't work for you, email us within <strong>30 days</strong> of purchase and we'll refund you in full. No questions asked.</p></details>
+  <details id="contact"><summary>Contact &amp; support</summary><p>Questions, problems or refund requests: <a href="mailto:support@reclaimdiskspace.com">support@reclaimdiskspace.com</a>. We usually reply within two business days.</p></details>
+  <details id="terms"><summary>Terms of sale</summary><ul>
+    <li>Your purchase gives you a personal license to use Headroom on Macs you own or control.</li>
+    <li>Quitting or force quitting an app can lose unsaved work in that app. Headroom asks apps to quit normally unless you choose Force Quit.</li>
+    <li>Headroom is provided "as is", without warranties of any kind, to the extent the law allows.</li>
+    <li>We may update these terms. The version on this page applies to new purchases.</li></ul></details>
+  <details id="privacy"><summary>Privacy</summary><ul>
+    <li>The Headroom app runs entirely on your Mac. It doesn't collect analytics, track you, or send anything about your apps or processes anywhere.</li>
+    <li>This website uses <a href="https://www.goatcounter.com">GoatCounter</a>, a privacy-friendly visit counter. It sets no cookies and doesn't store your IP address or any personal information.</li>
+    <li>When you buy, Stripe processes your payment and receives your email and payment details under <a href="https://stripe.com/privacy">Stripe's privacy policy</a>. We only receive your email and order details so we can send your download and support you.</li></ul></details>
+</div></section>
+
+<footer><div class="wrap"><a href="/">Reclaim</a> · <a href="/guides/">Mac guides</a><br>© 2026 Headroom · Made for the Mac</div></footer>
+<script>
+  function openHash(){var e=document.querySelector(location.hash||'#none');if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}}
+  addEventListener('hashchange',openHash);openHash();
+</script>
+<script data-goatcounter="https://reclaim.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
